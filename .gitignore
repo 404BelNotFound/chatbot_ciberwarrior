@@ -1,0 +1,10 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+usuarios.csv
+usuarios.json
+historial_bot.json
+captcha*.png
+logs/
